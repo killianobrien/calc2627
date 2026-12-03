@@ -53,3 +53,4 @@ Use the FTC part 1 to determine the derivative $F'(x)$.
 Now consider the $G(x)$ defined by 
 $$G(x) = \int_0^{x^2} t^2 + 3 \, dt , \quad (x>0).$$
 Use the result for $F'(x)$ in combination with the chain rule to determine $G'(x)$.
+Validate your answers to both parts by evaluating the definite integrals directly using the anti-differentiation principle from FTC part 2, and then differentiate the resulting expressions for $F(x)$ and $G(x)$.
