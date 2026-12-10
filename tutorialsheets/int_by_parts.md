@@ -38,9 +38,9 @@ a:hover {
 
 For the following integrals an appropriate substitution is needed first, before dealing with the resulting integral using the integration by parts technique. In each case, the first substitution to try, would be to set the new variable $u$ equal to the argument of the outer function in the composition that you see. 
 
-1. $$\int \sin(\sqrt{x}) \, dx$$
-2. $$\int \sin(\ln{x}) \, dx$$
-3. $$\int e^{2x} \sin\left ( e^x \right ) \, dx$$
-4. $$ \int e^{\sqrt{x}} \, dx$$
+4. $$\int \sin(\sqrt{x}) \, dx$$
+5. $$\int \sin(\ln{x}) \, dx$$
+6. $$\int e^{2x} \sin\left ( e^x \right ) \, dx$$
+7. $$ \int e^{\sqrt{x}} \, dx$$
 
 *You can find more exercises and examples in [APEX Calculus section 6.2](https://killianobrien.github.io/apex/output/html/sec_IBP.html).*
